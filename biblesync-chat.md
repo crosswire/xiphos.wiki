@@ -1,2 +1,0 @@
----
-#### BibleSync Chat
