@@ -11,3 +11,5 @@ Integrate forthcoming BibleSync enhancement.
 * Transmit() for new outgoing message.
 
 This should be very straightforward, requiring almost no internal knowledge of new BibleSync habits.
+
+Update 2018-04-29: BSP v2 includes chat, basic integration to use it is complete as of 4.1.1, but deliberately primitive for the moment: Uses simple discrete dialogs rather than an IRCish window. Need feedback on whether this is useful and whether it needs better support (like an IRCish window). "No markup support" is right, including can't boldface the name, ohwell.
